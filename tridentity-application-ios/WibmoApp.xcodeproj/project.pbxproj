@@ -1,0 +1,1002 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		032E2E1026284E9D00F4F292 /* CD-BANK-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 032E2E0F26284E9D00F4F292 /* CD-BANK-Info.plist */; };
+		036030A8266637C800865BEF /* (null) in Resources */ = {isa = PBXBuildFile; };
+		0360F7062626C8CA00CE80EC /* HomeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0360F6FB2626C8CA00CE80EC /* HomeController.swift */; };
+		03652E7D25CBFAF1002645C0 /* ScreenCtrl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0372EAB525C8167000BA90E5 /* ScreenCtrl.swift */; };
+		03652E7E25CBFAF1002645C0 /* AppCtrl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A1809A25C7947E00C80359 /* AppCtrl.swift */; };
+		03652E8F25CBFAF1002645C0 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037DE06125B9568300B66E9E /* ViewController.swift */; };
+		03652E9625CBFAF1002645C0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037DE05D25B9568300B66E9E /* AppDelegate.swift */; };
+		03652EA125CBFAF1002645C0 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 037DE06B25B9568400B66E9E /* LaunchScreen.storyboard */; };
+		04C8C4012DBA1D5100E557D6 /* Themes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B4E8872D64EAFD00BF31F1 /* Themes.swift */; };
+		0C718C5888B501D44AD60621 /* Pods_CD_BANK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DFFBFC2F722910134D43B2F /* Pods_CD_BANK.framework */; };
+		205EC3432B836B8400B755A1 /* TransactionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205EC3422B836B8400B755A1 /* TransactionViewController.swift */; };
+		2082FA9F2BDA3FF0000026EB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 037DE06925B9568400B66E9E /* Assets.xcassets */; };
+		20D67FB02B765EB3006F0A12 /* LoadingOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50766152B739BEE00178BF3 /* LoadingOverlay.swift */; };
+		3E8FF3482DC21AF600AF51F8 /* NavigationAppearanceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E8FF3472DC21AF600AF51F8 /* NavigationAppearanceManager.swift */; };
+		3E8FF34C2DC21C1D00AF51F8 /* UIViewController+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E8FF3492DC21C1100AF51F8 /* UIViewController+Extensions.swift */; };
+		6CFE8F672F28FDBA00DB863E /* TridentitySDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6CFE8F662F28FDBA00DB863E /* TridentitySDK.xcframework */; };
+		6CFE8F682F28FDBA00DB863E /* TridentitySDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 6CFE8F662F28FDBA00DB863E /* TridentitySDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		6CFE8F6B2F28FF6800DB863E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 6CFE8F6A2F28FF6800DB863E /* GoogleService-Info.plist */; };
+		7862321AE1C9B479C070C07A /* Pods_CD_BANK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DFFBFC2F722910134D43B2F /* Pods_CD_BANK.framework */; };
+		89EDA28D2DF4A23445F9CA68 /* Pods_CD_BANK_CD_BANKTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CABC2F396B7C0927B4050F05 /* Pods_CD_BANK_CD_BANKTests.framework */; };
+		A752584F2F2CEBF000407FCE /* CD-BANK.plist in Resources */ = {isa = PBXBuildFile; fileRef = A752584E2F2CEBF000407FCE /* CD-BANK.plist */; };
+		E50766182B739BEE00178BF3 /* LoadingOverlay.xib in Resources */ = {isa = PBXBuildFile; fileRef = E50766162B739BEE00178BF3 /* LoadingOverlay.xib */; };
+		E507661C2B739E7000178BF3 /* ClientAppSchemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E507661A2B739E7000178BF3 /* ClientAppSchemeManager.swift */; };
+		E513DA8D2A56DED6007B985A /* String+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = E513DA8C2A56DED6007B985A /* String+Extension.swift */; };
+		E53AB6CE2A580EB6002D6691 /* TridentityPushUtilityConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = E53AB6CD2A580EB6002D6691 /* TridentityPushUtilityConstants.swift */; };
+		E54C0BCB2AA1DA0F00187FEC /* Bundle+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54C0BCA2AA1DA0E00187FEC /* Bundle+Extension.swift */; };
+		E54DEE362A4892D0007863D4 /* ParentApp.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E54DEE352A4892D0007863D4 /* ParentApp.storyboard */; };
+		E56818FF2A48998C008B824A /* UIViewController+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = E56818FE2A48998C008B824A /* UIViewController+Extension.swift */; };
+		E57C07842A7A637500D34102 /* ToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E57C07832A7A637500D34102 /* ToastView.swift */; };
+		E5BB2EF92A86774600267FE2 /* TDYLocalSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BB2EF82A86774600267FE2 /* TDYLocalSettingsViewController.swift */; };
+		E5ECDD442B5A5FB70079B969 /* UIColor+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5ECDD432B5A5FB70079B969 /* UIColor+Extension.swift */; };
+		F87DE043A7DD641D7262F302 /* Pods_CD_BANK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DFFBFC2F722910134D43B2F /* Pods_CD_BANK.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		03EA601527F42D95003A4053 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 037DE05225B9568300B66E9E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 03652E7A25CBFAF1002645C0;
+			remoteInfo = "CD-BANK";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6CFE8F692F28FDBA00DB863E /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				6CFE8F682F28FDBA00DB863E /* TridentitySDK.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		031436A625D54E9B00FED994 /* WibmoAuthRes.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = WibmoAuthRes.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		032E2E0F26284E9D00F4F292 /* CD-BANK-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "CD-BANK-Info.plist"; sourceTree = SOURCE_ROOT; };
+		0333844525B98C04001DBFBE /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		0333845725B9C25F001DBFBE /* WibmoDBManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WibmoDBManager.swift; sourceTree = "<group>"; };
+		0360F6FB2626C8CA00CE80EC /* HomeController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeController.swift; sourceTree = "<group>"; };
+		03652EAA25CBFAF1002645C0 /* CD-BANK.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "CD-BANK.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0372EAB525C8167000BA90E5 /* ScreenCtrl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCtrl.swift; sourceTree = "<group>"; };
+		037DE05D25B9568300B66E9E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		037DE06125B9568300B66E9E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		037DE06725B9568300B66E9E /* WibmoApp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = WibmoApp.xcdatamodel; sourceTree = "<group>"; };
+		037DE06925B9568400B66E9E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		037DE06C25B9568400B66E9E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		03A1809A25C7947E00C80359 /* AppCtrl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCtrl.swift; sourceTree = "<group>"; };
+		03AC34722625BB3100046EA6 /* CD-BANK.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = "CD-BANK.entitlements"; sourceTree = SOURCE_ROOT; };
+		03EA601127F42D95003A4053 /* CD-BANKTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "CD-BANKTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		04B4E8872D64EAFD00BF31F1 /* Themes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Themes.swift; sourceTree = "<group>"; };
+		0C88D01A38CD7FBA959183D5 /* Pods-CD-BANKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANKTests.release.xcconfig"; path = "../../tridentity-application-ios/Pods/Target Support Files/Pods-CD-BANKTests/Pods-CD-BANKTests.release.xcconfig"; sourceTree = "<group>"; };
+		205EC3422B836B8400B755A1 /* TransactionViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TransactionViewController.swift; sourceTree = "<group>"; };
+		20C30F052BD8DA34006F771B /* HeadlessSampleAppViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadlessSampleAppViewController.swift; sourceTree = "<group>"; };
+		20DE5D0C2C5260A30009E7E1 /* Assets-MFA.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets-MFA.xcassets"; sourceTree = "<group>"; };
+		20F383472BF49AE5001F2F61 /* Assets-Headless.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets-Headless.xcassets"; sourceTree = "<group>"; };
+		3B6EE59AF4071617C3B73A76 /* Pods-CD-BANK-CD-BANKTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK-CD-BANKTests.debug.xcconfig"; path = "../../tridentity-application-ios/Pods/Target Support Files/Pods-CD-BANK-CD-BANKTests/Pods-CD-BANK-CD-BANKTests.debug.xcconfig"; sourceTree = "<group>"; };
+		3E8FF3472DC21AF600AF51F8 /* NavigationAppearanceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationAppearanceManager.swift; sourceTree = "<group>"; };
+		3E8FF3492DC21C1100AF51F8 /* UIViewController+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Extensions.swift"; sourceTree = "<group>"; };
+		6CFE8F662F28FDBA00DB863E /* TridentitySDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = TridentitySDK.xcframework; sourceTree = "<group>"; };
+		6CFE8F6A2F28FF6800DB863E /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		80170F5E23571514B0F4A0F3 /* Pods-CD-BANK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK.release.xcconfig"; path = "../../tridentity-application-ios/Pods/Target Support Files/Pods-CD-BANK/Pods-CD-BANK.release.xcconfig"; sourceTree = "<group>"; };
+		84E6D243416ABB898E1F3F7B /* Pods-CD-BANK-MFA.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK-MFA.debug.xcconfig"; path = "Target Support Files/Pods-CD-BANK-MFA/Pods-CD-BANK-MFA.debug.xcconfig"; sourceTree = "<group>"; };
+		8D8D1CDDBCA552A9F772918D /* Pods_CD_BANK_MFA.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CD_BANK_MFA.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DFFBFC2F722910134D43B2F /* Pods_CD_BANK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CD_BANK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A752584E2F2CEBF000407FCE /* CD-BANK.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "CD-BANK.plist"; sourceTree = "<group>"; };
+		B764D731BFBC7F9C25BDDDC3 /* Pods-CD-BANKTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANKTests.debug.xcconfig"; path = "../../tridentity-application-ios/Pods/Target Support Files/Pods-CD-BANKTests/Pods-CD-BANKTests.debug.xcconfig"; sourceTree = "<group>"; };
+		CABC2F396B7C0927B4050F05 /* Pods_CD_BANK_CD_BANKTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CD_BANK_CD_BANKTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D14B2714595D0F58BED90CD4 /* Pods-CD-BANK-MFA.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK-MFA.release.xcconfig"; path = "Target Support Files/Pods-CD-BANK-MFA/Pods-CD-BANK-MFA.release.xcconfig"; sourceTree = "<group>"; };
+		D8BEC0D7E2841503626B138D /* Pods-CD-BANK-Headless.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK-Headless.debug.xcconfig"; path = "Target Support Files/Pods-CD-BANK-Headless/Pods-CD-BANK-Headless.debug.xcconfig"; sourceTree = "<group>"; };
+		D97A22D4D820560EDE758DB5 /* Pods-CD-BANK-Headless.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK-Headless.release.xcconfig"; path = "Target Support Files/Pods-CD-BANK-Headless/Pods-CD-BANK-Headless.release.xcconfig"; sourceTree = "<group>"; };
+		DEC3147C8406F7856ECB6ADE /* Pods_CD_BANK_Headless.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CD_BANK_Headless.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E50766152B739BEE00178BF3 /* LoadingOverlay.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoadingOverlay.swift; sourceTree = "<group>"; };
+		E50766162B739BEE00178BF3 /* LoadingOverlay.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LoadingOverlay.xib; sourceTree = "<group>"; };
+		E507661A2B739E7000178BF3 /* ClientAppSchemeManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ClientAppSchemeManager.swift; sourceTree = "<group>"; };
+		E513DA8C2A56DED6007B985A /* String+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extension.swift"; sourceTree = "<group>"; };
+		E53AB6CD2A580EB6002D6691 /* TridentityPushUtilityConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TridentityPushUtilityConstants.swift; sourceTree = "<group>"; };
+		E54C0BCA2AA1DA0E00187FEC /* Bundle+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Bundle+Extension.swift"; sourceTree = "<group>"; };
+		E54DEE352A4892D0007863D4 /* ParentApp.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = ParentApp.storyboard; sourceTree = "<group>"; };
+		E562A9040C06DB3AA21AC24A /* Pods-CD-BANK-CD-BANKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK-CD-BANKTests.release.xcconfig"; path = "../../tridentity-application-ios/Pods/Target Support Files/Pods-CD-BANK-CD-BANKTests/Pods-CD-BANK-CD-BANKTests.release.xcconfig"; sourceTree = "<group>"; };
+		E56818FE2A48998C008B824A /* UIViewController+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Extension.swift"; sourceTree = "<group>"; };
+		E57C07832A7A637500D34102 /* ToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastView.swift; sourceTree = "<group>"; };
+		E5BB2EF82A86774600267FE2 /* TDYLocalSettingsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TDYLocalSettingsViewController.swift; sourceTree = "<group>"; };
+		E5ECDD432B5A5FB70079B969 /* UIColor+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Extension.swift"; sourceTree = "<group>"; };
+		FAB8B8A5BF41F6972E3552DE /* Pods-CD-BANK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CD-BANK.debug.xcconfig"; path = "../../tridentity-application-ios/Pods/Target Support Files/Pods-CD-BANK/Pods-CD-BANK.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		03652E9F25CBFAF1002645C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7862321AE1C9B479C070C07A /* Pods_CD_BANK.framework in Frameworks */,
+				F87DE043A7DD641D7262F302 /* Pods_CD_BANK.framework in Frameworks */,
+				6CFE8F672F28FDBA00DB863E /* TridentitySDK.xcframework in Frameworks */,
+				0C718C5888B501D44AD60621 /* Pods_CD_BANK.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03EA600E27F42D95003A4053 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89EDA28D2DF4A23445F9CA68 /* Pods_CD_BANK_CD_BANKTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0333841125B98193001DBFBE /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				0333844525B98C04001DBFBE /* CoreDataStack.swift */,
+				0333845725B9C25F001DBFBE /* WibmoDBManager.swift */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		035BFAC425C3D5E500FA6218 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				03A1809A25C7947E00C80359 /* AppCtrl.swift */,
+				0372EAB525C8167000BA90E5 /* ScreenCtrl.swift */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		0360F6F62626C87C00CE80EC /* BankScreens */ = {
+			isa = PBXGroup;
+			children = (
+				E50766192B739E7000178BF3 /* ClientAppFeatureManagement */,
+				E56818FD2A489959008B824A /* Extensions */,
+				0360F7122626C8D700CE80EC /* View */,
+				0360F6F92626C8CA00CE80EC /* ViewController */,
+			);
+			path = BankScreens;
+			sourceTree = "<group>";
+		};
+		0360F6F92626C8CA00CE80EC /* ViewController */ = {
+			isa = PBXGroup;
+			children = (
+				3E8FF3492DC21C1100AF51F8 /* UIViewController+Extensions.swift */,
+				3E8FF3472DC21AF600AF51F8 /* NavigationAppearanceManager.swift */,
+				04B4E8872D64EAFD00BF31F1 /* Themes.swift */,
+				205EC3422B836B8400B755A1 /* TransactionViewController.swift */,
+				20C30F052BD8DA34006F771B /* HeadlessSampleAppViewController.swift */,
+				0360F6FB2626C8CA00CE80EC /* HomeController.swift */,
+				E5BB2EF82A86774600267FE2 /* TDYLocalSettingsViewController.swift */,
+			);
+			path = ViewController;
+			sourceTree = "<group>";
+		};
+		0360F7122626C8D700CE80EC /* View */ = {
+			isa = PBXGroup;
+			children = (
+				E57C07832A7A637500D34102 /* ToastView.swift */,
+				E50766152B739BEE00178BF3 /* LoadingOverlay.swift */,
+				E50766162B739BEE00178BF3 /* LoadingOverlay.xib */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		037DE05125B9568300B66E9E = {
+			isa = PBXGroup;
+			children = (
+				037DE05C25B9568300B66E9E /* WibmoApp */,
+				037DE05B25B9568300B66E9E /* Products */,
+				67BF00C33192536F5DDCCEEA /* Frameworks */,
+				5304FDD56023A94B8AA05BFC /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		037DE05B25B9568300B66E9E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				03652EAA25CBFAF1002645C0 /* CD-BANK.app */,
+				03EA601127F42D95003A4053 /* CD-BANKTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		037DE05C25B9568300B66E9E /* WibmoApp */ = {
+			isa = PBXGroup;
+			children = (
+				0360F6F62626C87C00CE80EC /* BankScreens */,
+				03AC34722625BB3100046EA6 /* CD-BANK.entitlements */,
+				035BFAC425C3D5E500FA6218 /* Configuration */,
+				0333841125B98193001DBFBE /* CoreData */,
+				037DE05D25B9568300B66E9E /* AppDelegate.swift */,
+				E53AB6CD2A580EB6002D6691 /* TridentityPushUtilityConstants.swift */,
+				037DE06125B9568300B66E9E /* ViewController.swift */,
+				E54DEE352A4892D0007863D4 /* ParentApp.storyboard */,
+				20DE5D0C2C5260A30009E7E1 /* Assets-MFA.xcassets */,
+				20F383472BF49AE5001F2F61 /* Assets-Headless.xcassets */,
+				037DE06925B9568400B66E9E /* Assets.xcassets */,
+				037DE06B25B9568400B66E9E /* LaunchScreen.storyboard */,
+				038DE7BA25CBD0E600E42F19 /* Supporting Files */,
+			);
+			path = WibmoApp;
+			sourceTree = "<group>";
+		};
+		038DE7BA25CBD0E600E42F19 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				A752584E2F2CEBF000407FCE /* CD-BANK.plist */,
+				6CFE8F6A2F28FF6800DB863E /* GoogleService-Info.plist */,
+				032E2E0F26284E9D00F4F292 /* CD-BANK-Info.plist */,
+				037DE06625B9568300B66E9E /* WibmoApp.xcdatamodeld */,
+			);
+			path = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		5304FDD56023A94B8AA05BFC /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FAB8B8A5BF41F6972E3552DE /* Pods-CD-BANK.debug.xcconfig */,
+				80170F5E23571514B0F4A0F3 /* Pods-CD-BANK.release.xcconfig */,
+				D8BEC0D7E2841503626B138D /* Pods-CD-BANK-Headless.debug.xcconfig */,
+				D97A22D4D820560EDE758DB5 /* Pods-CD-BANK-Headless.release.xcconfig */,
+				84E6D243416ABB898E1F3F7B /* Pods-CD-BANK-MFA.debug.xcconfig */,
+				D14B2714595D0F58BED90CD4 /* Pods-CD-BANK-MFA.release.xcconfig */,
+				B764D731BFBC7F9C25BDDDC3 /* Pods-CD-BANKTests.debug.xcconfig */,
+				0C88D01A38CD7FBA959183D5 /* Pods-CD-BANKTests.release.xcconfig */,
+				3B6EE59AF4071617C3B73A76 /* Pods-CD-BANK-CD-BANKTests.debug.xcconfig */,
+				E562A9040C06DB3AA21AC24A /* Pods-CD-BANK-CD-BANKTests.release.xcconfig */,
+			);
+			name = Pods;
+			path = "../tridentity-ios-pod/Pods";
+			sourceTree = "<group>";
+		};
+		67BF00C33192536F5DDCCEEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6CFE8F662F28FDBA00DB863E /* TridentitySDK.xcframework */,
+				031436A625D54E9B00FED994 /* WibmoAuthRes.bundle */,
+				9DFFBFC2F722910134D43B2F /* Pods_CD_BANK.framework */,
+				8D8D1CDDBCA552A9F772918D /* Pods_CD_BANK_MFA.framework */,
+				DEC3147C8406F7856ECB6ADE /* Pods_CD_BANK_Headless.framework */,
+				CABC2F396B7C0927B4050F05 /* Pods_CD_BANK_CD_BANKTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E50766192B739E7000178BF3 /* ClientAppFeatureManagement */ = {
+			isa = PBXGroup;
+			children = (
+				E507661A2B739E7000178BF3 /* ClientAppSchemeManager.swift */,
+			);
+			path = ClientAppFeatureManagement;
+			sourceTree = "<group>";
+		};
+		E56818FD2A489959008B824A /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				E56818FE2A48998C008B824A /* UIViewController+Extension.swift */,
+				E513DA8C2A56DED6007B985A /* String+Extension.swift */,
+				E54C0BCA2AA1DA0E00187FEC /* Bundle+Extension.swift */,
+				E5ECDD432B5A5FB70079B969 /* UIColor+Extension.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		03652E7A25CBFAF1002645C0 /* CD-BANK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03652EA725CBFAF1002645C0 /* Build configuration list for PBXNativeTarget "CD-BANK" */;
+			buildPhases = (
+				32F14E8BB33D2151C5BB794A /* [CP] Check Pods Manifest.lock */,
+				03652E7C25CBFAF1002645C0 /* Sources */,
+				03652E9F25CBFAF1002645C0 /* Frameworks */,
+				03652EA025CBFAF1002645C0 /* Resources */,
+				03704ED325EE460B00AE95DF /* Missing DSYM */,
+				56C31EB87F7397123EC5F821 /* [CP] Embed Pods Frameworks */,
+				6CFE8F692F28FDBA00DB863E /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CD-BANK";
+			productName = WibmoApp;
+			productReference = 03652EAA25CBFAF1002645C0 /* CD-BANK.app */;
+			productType = "com.apple.product-type.application";
+		};
+		03EA601027F42D95003A4053 /* CD-BANKTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03EA601927F42D95003A4053 /* Build configuration list for PBXNativeTarget "CD-BANKTests" */;
+			buildPhases = (
+				6D2CD5901EA741E8C3AABD75 /* [CP] Check Pods Manifest.lock */,
+				03EA600D27F42D95003A4053 /* Sources */,
+				03EA600E27F42D95003A4053 /* Frameworks */,
+				03EA600F27F42D95003A4053 /* Resources */,
+				20879EFA2AA72B6700B7AFE2 /* ShellScript */,
+				DA9111774E6083FA09CD0323 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				03EA601627F42D95003A4053 /* PBXTargetDependency */,
+			);
+			name = "CD-BANKTests";
+			productName = "CD-BANKTests";
+			productReference = 03EA601127F42D95003A4053 /* CD-BANKTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		037DE05225B9568300B66E9E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1300;
+				LastUpgradeCheck = 1220;
+				TargetAttributes = {
+					03EA601027F42D95003A4053 = {
+						CreatedOnToolsVersion = 13.0;
+						TestTargetID = 03652E7A25CBFAF1002645C0;
+					};
+				};
+			};
+			buildConfigurationList = 037DE05525B9568300B66E9E /* Build configuration list for PBXProject "WibmoApp" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 037DE05125B9568300B66E9E;
+			productRefGroup = 037DE05B25B9568300B66E9E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				03652E7A25CBFAF1002645C0 /* CD-BANK */,
+				03EA601027F42D95003A4053 /* CD-BANKTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		03652EA025CBFAF1002645C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				032E2E1026284E9D00F4F292 /* CD-BANK-Info.plist in Resources */,
+				2082FA9F2BDA3FF0000026EB /* Assets.xcassets in Resources */,
+				03652EA125CBFAF1002645C0 /* LaunchScreen.storyboard in Resources */,
+				E50766182B739BEE00178BF3 /* LoadingOverlay.xib in Resources */,
+				036030A8266637C800865BEF /* (null) in Resources */,
+				E54DEE362A4892D0007863D4 /* ParentApp.storyboard in Resources */,
+				6CFE8F6B2F28FF6800DB863E /* GoogleService-Info.plist in Resources */,
+				A752584F2F2CEBF000407FCE /* CD-BANK.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03EA600F27F42D95003A4053 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		03704ED325EE460B00AE95DF /* Missing DSYM */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}\n",
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/Supporting\\ Files/$(INFOPLIST_PATH)",
+			);
+			name = "Missing DSYM";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "find dSYM_directory -name \"*.dSYM\" | xargs -I \\{\\} $PODS_ROOT/FirebaseCrashlytics/upload-symbols -gsp /path/to/GoogleService-Info.plist -p platform \\{\\}\n";
+		};
+		20879EFA2AA72B6700B7AFE2 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\nif which swiftlint >/dev/null; then\n  swiftlint\nelse\n  echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+		};
+		32F14E8BB33D2151C5BB794A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CD-BANK-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		56C31EB87F7397123EC5F821 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-CD-BANK/Pods-CD-BANK-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-CD-BANK/Pods-CD-BANK-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-CD-BANK/Pods-CD-BANK-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6D2CD5901EA741E8C3AABD75 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CD-BANK-CD-BANKTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DA9111774E6083FA09CD0323 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-CD-BANK-CD-BANKTests/Pods-CD-BANK-CD-BANKTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-CD-BANK-CD-BANKTests/Pods-CD-BANK-CD-BANKTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-CD-BANK-CD-BANKTests/Pods-CD-BANK-CD-BANKTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		03652E7C25CBFAF1002645C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03652E7D25CBFAF1002645C0 /* ScreenCtrl.swift in Sources */,
+				03652E7E25CBFAF1002645C0 /* AppCtrl.swift in Sources */,
+				E507661C2B739E7000178BF3 /* ClientAppSchemeManager.swift in Sources */,
+				E53AB6CE2A580EB6002D6691 /* TridentityPushUtilityConstants.swift in Sources */,
+				3E8FF34C2DC21C1D00AF51F8 /* UIViewController+Extensions.swift in Sources */,
+				03652E8F25CBFAF1002645C0 /* ViewController.swift in Sources */,
+				E5BB2EF92A86774600267FE2 /* TDYLocalSettingsViewController.swift in Sources */,
+				03652E9625CBFAF1002645C0 /* AppDelegate.swift in Sources */,
+				E54C0BCB2AA1DA0F00187FEC /* Bundle+Extension.swift in Sources */,
+				E513DA8D2A56DED6007B985A /* String+Extension.swift in Sources */,
+				E56818FF2A48998C008B824A /* UIViewController+Extension.swift in Sources */,
+				E57C07842A7A637500D34102 /* ToastView.swift in Sources */,
+				E5ECDD442B5A5FB70079B969 /* UIColor+Extension.swift in Sources */,
+				205EC3432B836B8400B755A1 /* TransactionViewController.swift in Sources */,
+				3E8FF3482DC21AF600AF51F8 /* NavigationAppearanceManager.swift in Sources */,
+				04C8C4012DBA1D5100E557D6 /* Themes.swift in Sources */,
+				20D67FB02B765EB3006F0A12 /* LoadingOverlay.swift in Sources */,
+				0360F7062626C8CA00CE80EC /* HomeController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		03EA600D27F42D95003A4053 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		03EA601627F42D95003A4053 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 03652E7A25CBFAF1002645C0 /* CD-BANK */;
+			targetProxy = 03EA601527F42D95003A4053 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		037DE06B25B9568400B66E9E /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				037DE06C25B9568400B66E9E /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		03652EA825CBFAF1002645C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FAB8B8A5BF41F6972E3552DE /* Pods-CD-BANK.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "CD-BANK.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.1.1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3T2M5UN5C5;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/CryptoSwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Differentiator\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseABTesting\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCore\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCoreDiagnostics\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCrashlytics\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseInstallations\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseMessaging\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebasePerformance\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseRemoteConfig\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleDataTransport\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleUtilities\"",
+					"\"$(PODS_CONFIGURATION_BUILD_DIR)/IOSSecuritySuite\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/KeychainSwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Keys\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PKHUD\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PromisesObjC\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/ReachabilitySwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxCocoa\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxDataSources\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxRelay\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxSwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/SwiftOTP\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/TridentitySDK\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/lottie-ios\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/nanopb\"",
+					"\"${PODS_ROOT}/FirebaseAnalytics/Frameworks\"",
+					"\"${PODS_ROOT}/GoogleAppMeasurement/Frameworks\"",
+					"\"${PODS_XCFRAMEWORKS_BUILD_DIR}/FirebaseAnalytics/AdIdSupport\"",
+					"\"${PODS_XCFRAMEWORKS_BUILD_DIR}/GoogleAppMeasurement/AdIdSupport\"",
+					"\"${PODS_XCFRAMEWORKS_BUILD_DIR}/GoogleAppMeasurement/WithoutAdIdSupport\"",
+					"$(PROJECT_DIR)",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/CryptoSwift/CryptoSwift.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Differentiator/Differentiator.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseABTesting/FirebaseABTesting.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCore/FirebaseCore.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCoreDiagnostics/FirebaseCoreDiagnostics.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCrashlytics/FirebaseCrashlytics.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseInstallations/FirebaseInstallations.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseMessaging/FirebaseMessaging.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebasePerformance/FirebasePerformance.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseRemoteConfig/FirebaseRemoteConfig.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleDataTransport/GoogleDataTransport.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleUtilities/GoogleUtilities.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/IOSSecuritySuite/IOSSecuritySuite.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/KeychainSwift/KeychainSwift.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Keys/Keys.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PKHUD/PKHUD.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PromisesObjC/FBLPromises.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/ReachabilitySwift/Reachability.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxCocoa/RxCocoa.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxDataSources/RxDataSources.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxRelay/RxRelay.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxSwift/RxSwift.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/SwiftOTP/SwiftOTP.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/TridentitySDK/TridentitySDK.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/lottie-ios/Lottie.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/nanopb/nanopb.framework/Headers\"",
+					"\"${PODS_ROOT}/Headers/Public\"",
+					"\"${PODS_ROOT}/Headers/Public/Firebase\"",
+					"$(inherited)",
+					"${PODS_ROOT}/Firebase/CoreOnly/Sources",
+					"\"${PODS_TARGET_SRCROOT}/Sources/FBLPromises/include\"",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/CD-BANK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = "INCLUDE_SOURCE\n";
+				OTHER_SWIFT_FLAGS = "$(inherited) -D DEBUG -DSIB";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wibmo.tridentity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-Osize";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		03652EA925CBFAF1002645C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 80170F5E23571514B0F4A0F3 /* Pods-CD-BANK.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "CD-BANK.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.1.1;
+				DEVELOPMENT_TEAM = 3T2M5UN5C5;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/CryptoSwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Differentiator\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseABTesting\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCore\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCoreDiagnostics\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCrashlytics\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseInstallations\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseMessaging\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebasePerformance\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseRemoteConfig\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleDataTransport\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleUtilities\"",
+					"\"$(PODS_CONFIGURATION_BUILD_DIR)/IOSSecuritySuite\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/KeychainSwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Keys\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PKHUD\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PromisesObjC\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/ReachabilitySwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxCocoa\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxDataSources\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxRelay\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxSwift\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/SwiftOTP\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/TridentitySDK\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/lottie-ios\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/nanopb\"",
+					"\"${PODS_ROOT}/FirebaseAnalytics/Frameworks\"",
+					"\"${PODS_ROOT}/GoogleAppMeasurement/Frameworks\"",
+					"\"${PODS_XCFRAMEWORKS_BUILD_DIR}/FirebaseAnalytics/AdIdSupport\"",
+					"\"${PODS_XCFRAMEWORKS_BUILD_DIR}/GoogleAppMeasurement/AdIdSupport\"",
+					"\"${PODS_XCFRAMEWORKS_BUILD_DIR}/GoogleAppMeasurement/WithoutAdIdSupport\"",
+					"$(PROJECT_DIR)",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/CryptoSwift/CryptoSwift.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Differentiator/Differentiator.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseABTesting/FirebaseABTesting.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCore/FirebaseCore.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCoreDiagnostics/FirebaseCoreDiagnostics.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseCrashlytics/FirebaseCrashlytics.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseInstallations/FirebaseInstallations.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseMessaging/FirebaseMessaging.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebasePerformance/FirebasePerformance.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/FirebaseRemoteConfig/FirebaseRemoteConfig.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleDataTransport/GoogleDataTransport.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/GoogleUtilities/GoogleUtilities.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/IOSSecuritySuite/IOSSecuritySuite.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/KeychainSwift/KeychainSwift.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/Keys/Keys.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PKHUD/PKHUD.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/PromisesObjC/FBLPromises.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/ReachabilitySwift/Reachability.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxCocoa/RxCocoa.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxDataSources/RxDataSources.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxRelay/RxRelay.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/RxSwift/RxSwift.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/SwiftOTP/SwiftOTP.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/TridentitySDK/TridentitySDK.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/lottie-ios/Lottie.framework/Headers\"",
+					"\"${PODS_CONFIGURATION_BUILD_DIR}/nanopb/nanopb.framework/Headers\"",
+					"\"${PODS_ROOT}/Headers/Public\"",
+					"\"${PODS_ROOT}/Headers/Public/Firebase\"",
+					"$(inherited)",
+					"${PODS_ROOT}/Firebase/CoreOnly/Sources",
+					"\"${PODS_TARGET_SRCROOT}/Sources/FBLPromises/include\"",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/CD-BANK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_SWIFT_FLAGS = "-DSIB";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wibmo.tridentity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		037DE06F25B9568400B66E9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 4.0;
+			};
+			name = Debug;
+		};
+		037DE07025B9568400B66E9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 4.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		03EA601727F42D95003A4053 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B6EE59AF4071617C3B73A76 /* Pods-CD-BANK-CD-BANKTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2GCMC8WV23;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 2GCMC8WV23;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.test.Sdk.CD-BANKTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CD-BANK.app/CD-BANK";
+			};
+			name = Debug;
+		};
+		03EA601827F42D95003A4053 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E562A9040C06DB3AA21AC24A /* Pods-CD-BANK-CD-BANKTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2GCMC8WV23;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.test.Sdk.CD-BANKTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CD-BANK.app/CD-BANK";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03652EA725CBFAF1002645C0 /* Build configuration list for PBXNativeTarget "CD-BANK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03652EA825CBFAF1002645C0 /* Debug */,
+				03652EA925CBFAF1002645C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		037DE05525B9568300B66E9E /* Build configuration list for PBXProject "WibmoApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				037DE06F25B9568400B66E9E /* Debug */,
+				037DE07025B9568400B66E9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		03EA601927F42D95003A4053 /* Build configuration list for PBXNativeTarget "CD-BANKTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03EA601727F42D95003A4053 /* Debug */,
+				03EA601827F42D95003A4053 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		037DE06625B9568300B66E9E /* WibmoApp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				037DE06725B9568300B66E9E /* WibmoApp.xcdatamodel */,
+			);
+			currentVersion = 037DE06725B9568300B66E9E /* WibmoApp.xcdatamodel */;
+			path = WibmoApp.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 037DE05225B9568300B66E9E /* Project object */;
+}

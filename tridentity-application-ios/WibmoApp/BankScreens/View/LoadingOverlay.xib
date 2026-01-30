@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="LoadingOverlay" customModule="TridentitySDK" customModuleProvider="target">
+            <connections>
+                <outlet property="backgroundOpaqueView" destination="TvD-mK-UJd" id="7Ca-Jm-cqB"/>
+                <outlet property="customLoaderImageView" destination="KXQ-02-FGQ" id="Cvx-jL-fV8"/>
+                <outlet property="indicator" destination="EtK-PA-hht" id="dlm-Dl-OSv"/>
+                <outlet property="mainView" destination="iN0-l3-epB" id="rYa-dd-O8f"/>
+                <outlet property="messageLabel" destination="N2I-SM-HIT" id="b7m-Cn-IXd"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" restorationIdentifier="LoadingOverlay" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view alpha="0.5" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="TvD-mK-UJd">
+                    <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </view>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="b1d-dw-Ef7">
+                    <rect key="frame" x="145" y="349.66666666666669" width="100" height="145"/>
+                    <subviews>
+                        <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="EtK-PA-hht">
+                            <rect key="frame" x="31.666666666666657" y="0.0" width="37" height="37"/>
+                        </activityIndicatorView>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="custom_loader.gif" translatesAutoresizingMaskIntoConstraints="NO" id="KXQ-02-FGQ">
+                            <rect key="frame" x="0.0" y="45" width="100" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="KXQ-02-FGQ" secondAttribute="height" multiplier="1:1" id="akK-Ih-Xyj"/>
+                                <constraint firstAttribute="width" constant="100" id="q8Q-6z-I7S"/>
+                            </constraints>
+                        </imageView>
+                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Please wait…" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="N2I-SM-HIT">
+                            <rect key="frame" x="0.66666666666665719" y="145" width="99" height="0.0"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <constraints>
+                <constraint firstItem="b1d-dw-Ef7" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="MDX-Yw-Cpu"/>
+                <constraint firstItem="b1d-dw-Ef7" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="NEg-Km-EDj"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="TvD-mK-UJd" secondAttribute="trailing" id="WYx-qt-i8J"/>
+                <constraint firstItem="TvD-mK-UJd" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="a1B-3q-c0r"/>
+                <constraint firstItem="TvD-mK-UJd" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="gZq-rN-HxE"/>
+                <constraint firstAttribute="bottom" secondItem="TvD-mK-UJd" secondAttribute="bottom" id="xj4-DP-Ig3"/>
+            </constraints>
+            <point key="canvasLocation" x="120" y="20"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="custom_loader.gif" width="150" height="150"/>
+    </resources>
+</document>

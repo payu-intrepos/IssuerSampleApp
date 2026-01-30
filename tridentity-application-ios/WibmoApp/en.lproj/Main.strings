@@ -1,0 +1,102 @@
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "0JP-9O-ERg"; */
+"0JP-9O-ERg.text" = "Label";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "1UH-Jl-0h4"; */
+"1UH-Jl-0h4.text" = "Label";
+
+/* Class = "UILabel"; text = "Secure & Frictionless Payment"; ObjectID = "2In-Hx-PS1"; */
+"2In-Hx-PS1.text" = "Secure & Frictionless Payment";
+
+/* Class = "UIButton"; normalTitle = "DECLINE"; ObjectID = "3bf-jw-Za0"; */
+"3bf-jw-Za0.normalTitle" = "DECLINE";
+
+/* Class = "UILabel"; text = "Timestamp"; ObjectID = "4zL-3s-qrC"; */
+"4zL-3s-qrC.text" = "Timestamp";
+
+/* Class = "UILabel"; text = "v1.2.3"; ObjectID = "5qW-gE-vs4"; */
+"5qW-gE-vs4.text" = "v1.2.3";
+
+/* Class = "UILabel"; text = "Price"; ObjectID = "5vn-MA-2sK"; */
+"5vn-MA-2sK.text" = "Price";
+
+/* Class = "UILabel"; text = "PUSH NOTIFICATION"; ObjectID = "8vA-0K-B2e"; */
+"8vA-0K-B2e.text" = "PUSH NOTIFICATION";
+
+/* Class = "UIButton"; normalTitle = "PAY"; ObjectID = "V1j-Wx-qUz"; */
+"V1j-Wx-qUz.normalTitle" = "PAY";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Vhm-GT-ggO"; */
+"Vhm-GT-ggO.text" = "Label";
+
+/* Class = "UILabel"; text = "Hi, User"; ObjectID = "WAZ-7w-ZoL"; */
+"WAZ-7w-ZoL.text" = "Hi, User";
+
+/* Class = "UILabel"; text = "2520"; ObjectID = "WLs-Qf-lAl"; */
+"WLs-Qf-lAl.text" = "2520";
+
+/* Class = "UILabel"; text = "Your De-registration completed successfully."; ObjectID = "Wga-uQ-A6y"; */
+"Wga-uQ-A6y.text" = "Your De-registration completed successfully.";
+
+/* Class = "UILabel"; text = "MERCHANT"; ObjectID = "WyK-bg-vDv"; */
+"WyK-bg-vDv.text" = "MERCHANT";
+
+/* Class = "UILabel"; text = "MERCHANT"; ObjectID = "X8I-nk-LuV"; */
+"X8I-nk-LuV.text" = "MERCHANT";
+
+/* Class = "UILabel"; text = "OFFLINE OTP"; ObjectID = "bbd-zb-ioS"; */
+"bbd-zb-ioS.text" = "OFFLINE OTP";
+
+/* Class = "UILabel"; text = "Can Pass"; ObjectID = "cWq-e3-cJ5"; */
+"cWq-e3-cJ5.text" = "Can Pass";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "dFB-9H-66c"; */
+"dFB-9H-66c.text" = "Label";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "dYZ-YC-ANf"; */
+"dYZ-YC-ANf.text" = "Label";
+
+/* Class = "UILabel"; text = "Push Notification"; ObjectID = "gva-GX-94L"; */
+"gva-GX-94L.text" = "Push Notification";
+
+/* Class = "UILabel"; text = "Profile"; ObjectID = "h5t-YL-yRe"; */
+"h5t-YL-yRe.text" = "Profile";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "kLE-Fw-t8f"; */
+"kLE-Fw-t8f.text" = "Label";
+
+/* Class = "UILabel"; text = "Complete!"; ObjectID = "leo-J3-i3w"; */
+"leo-J3-i3w.text" = "Complete!";
+
+/* Class = "UILabel"; text = "TRANSACTION HISTORY"; ObjectID = "mJa-wd-yXy"; */
+"mJa-wd-yXy.text" = "TRANSACTION HISTORY";
+
+/* Class = "UILabel"; text = "By providing you agree to our Terms & Conditions and Privacy policy"; ObjectID = "meI-Fg-E3R"; */
+"meI-Fg-E3R.text" = "By providing you agree to our Terms & Conditions and Privacy policy";
+
+/* Class = "UILabel"; text = "Product"; ObjectID = "nKL-wG-slm"; */
+"nKL-wG-slm.text" = "Product";
+
+/* Class = "UIButton"; normalTitle = "REGISTER"; ObjectID = "oYf-YF-ai8"; */
+"oYf-YF-ai8.normalTitle" = "REGISTER";
+
+/* Class = "UIButton"; normalTitle = "EXIT"; ObjectID = "sj1-ac-hAU"; */
+"sj1-ac-hAU.normalTitle" = "EXIT";
+
+/* Class = "UINavigationItem"; title = "Home"; ObjectID = "sxf-Po-fOg"; */
+"sxf-Po-fOg.title" = "Home";
+
+/* Class = "UILabel"; text = "M"; ObjectID = "tZW-3f-7Ls"; */
+"tZW-3f-7Ls.text" = "M";
+
+/* Class = "UILabel"; text = "We will send and auto-receive an SMS to verify your mobile number.Regular SMS charges may apply"; ObjectID = "xvU-Rw-wS3"; */
+"xvU-Rw-wS3.text" = "We will send and auto-receive an SMS to verify your mobile number.Regular SMS charges may apply";
+
+/* Class = "UIButton"; normalTitle = "CANCEL"; ObjectID = "yej-Xx-3Rr"; */
+"yej-Xx-3Rr.normalTitle" = "CANCEL";
+
+/* Class = "UILabel"; text = "M"; ObjectID = "z4C-BZ-6VT"; */
+"z4C-BZ-6VT.text" = "M";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "zPY-NP-EVA"; */
+"zPY-NP-EVA.text" = "Label";
